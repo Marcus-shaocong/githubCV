@@ -1,0 +1,1020 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shaocong Liang - Resume</title>
+<style>
+  @page { size: letter; margin: 0; }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: 'Segoe UI', Calibri, Arial, sans-serif;
+    font-size: 10pt;
+    line-height: 1.5;
+    color: #333;
+    max-width: 8.5in;
+    margin: 0 auto;
+    background: #fff;
+    display: flex;
+    min-height: 100vh;
+  }
+
+  /* LEFT SIDEBAR */
+  .sidebar {
+    width: 230px;
+    min-width: 230px;
+    background: #1e3a5f;
+    color: #e8edf2;
+    padding: 28px 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+  .sidebar h1 {
+    font-size: 17pt;
+    font-weight: 700;
+    color: #fff;
+    text-align: center;
+    line-height: 1.2;
+    letter-spacing: 1px;
+  }
+  .sidebar .title {
+    text-align: center;
+    font-size: 9.5pt;
+    color: #9bb8d4;
+    margin-top: -2px;
+    margin-bottom: 4px;
+  }
+  .sidebar .divider {
+    border: none;
+    border-top: 1px solid #3a5f8a;
+    margin: 2px 0;
+  }
+  .sidebar .section-title {
+    font-size: 9pt;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: #9bb8d4;
+    margin-bottom: 5px;
+  }
+  .sidebar .contact-item {
+    font-size: 8.5pt;
+    margin-bottom: 4px;
+    display: flex;
+    align-items: flex-start;
+    gap: 5px;
+  }
+  .sidebar .contact-item .icon {
+    font-size: 9pt;
+    min-width: 14px;
+    text-align: center;
+  }
+  .sidebar a {
+    color: #b8d4f0;
+    text-decoration: none;
+  }
+
+  .sidebar .skill-category {
+    margin-bottom: 6px;
+  }
+  .sidebar .skill-cat-name {
+    font-size: 8.5pt;
+    font-weight: 600;
+    color: #fff;
+    margin-bottom: 2px;
+  }
+  .sidebar .skill-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 3px;
+  }
+  .sidebar .skill-tag {
+    font-size: 7.5pt;
+    background: rgba(255,255,255,0.12);
+    padding: 1px 5px;
+    border-radius: 3px;
+    color: #d0dde8;
+  }
+
+  .lang-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 3px;
+    font-size: 8.5pt;
+  }
+  .lang-bar-bg {
+    width: 75px;
+    height: 5px;
+    background: rgba(255,255,255,0.15);
+    border-radius: 3px;
+    overflow: hidden;
+  }
+  .lang-bar {
+    height: 100%;
+    background: #5b9bd5;
+    border-radius: 3px;
+  }
+
+  /* RIGHT MAIN CONTENT */
+  .main {
+    flex: 1;
+    padding: 24px 26px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  .main .section-title {
+    font-size: 10.5pt;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    color: #1e3a5f;
+    border-bottom: 2px solid #1e3a5f;
+    padding-bottom: 2px;
+    margin-bottom: 4px;
+  }
+
+  .summary-text {
+    font-size: 9pt;
+    color: #444;
+    text-align: justify;
+  }
+
+  .exp-entry {
+    margin-bottom: 10px;
+  }
+  .exp-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+  }
+  .exp-role {
+    font-weight: 700;
+    font-size: 10pt;
+    color: #1e3a5f;
+  }
+  .exp-date {
+    font-size: 8.5pt;
+    color: #777;
+    white-space: nowrap;
+  }
+  .exp-company {
+    font-size: 9pt;
+    color: #555;
+    font-style: italic;
+    margin-bottom: 2px;
+  }
+  .exp-entry ul {
+    margin-left: 14px;
+    font-size: 9pt;
+    color: #444;
+  }
+  .exp-entry li { margin-bottom: 1px; }
+
+  .edu-entry {
+    margin-bottom: 5px;
+  }
+  .edu-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+  }
+  .edu-degree {
+    font-weight: 700;
+    font-size: 9.5pt;
+  }
+  .edu-date {
+    font-size: 8.5pt;
+    color: #777;
+  }
+  .edu-school {
+    font-size: 9pt;
+    color: #555;
+    font-style: italic;
+  }
+
+  .cert-item {
+    font-size: 8.5pt;
+    margin-bottom: 3px;
+  }
+
+  @media print {
+    body { min-height: auto; }
+    .sidebar { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    .tabs { display: none; }
+    .lang-content { display: block !important; }
+  }
+
+  /* TABS */
+  .tabs {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    background: #1e3a5f;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    padding: 10px;
+    z-index: 1000;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+  }
+  .tab-btn {
+    background: rgba(255,255,255,0.1);
+    color: #fff;
+    border: 2px solid rgba(255,255,255,0.3);
+    padding: 8px 20px;
+    cursor: pointer;
+    font-size: 11pt;
+    font-weight: 600;
+    border-radius: 5px;
+    transition: all 0.3s;
+  }
+  .tab-btn:hover {
+    background: rgba(255,255,255,0.2);
+  }
+  .tab-btn.active {
+    background: #5b9bd5;
+    border-color: #5b9bd5;
+  }
+  .lang-content {
+    display: none;
+  }
+  .lang-content.active {
+    display: flex;
+  }
+  body {
+    padding-top: 50px;
+  }
+</style>
+</head>
+<body>
+
+<!-- TABS -->
+<div class="tabs">
+  <button class="tab-btn active" onclick="switchLang('en')">English</button>
+  <button class="tab-btn" onclick="switchLang('zh')">中文</button>
+  <button class="tab-btn" onclick="switchLang('ja')">日本語</button>
+</div>
+
+<script>
+function switchLang(lang) {
+  // Hide all content
+  document.querySelectorAll('.lang-content').forEach(el => el.classList.remove('active'));
+  // Remove active from all tabs
+  document.querySelectorAll('.tab-btn').forEach(btn => btn.classList.remove('active'));
+  // Show selected content
+  document.getElementById('content-' + lang).classList.add('active');
+  // Activate selected tab
+  event.target.classList.add('active');
+}
+</script>
+
+<!-- ENGLISH CONTENT -->
+<div id="content-en" class="lang-content active">
+<!-- SIDEBAR -->
+<div class="sidebar">
+  <div>
+    <h1>Shaocong<br>Liang</h1>
+    <div class="title">Senior Software Engineer<br>Performance &amp; Storage Systems</div>
+  </div>
+
+  <hr class="divider">
+
+  <div>
+    <div class="section-title">Contact</div>
+    <div class="contact-item"><span class="icon">&#9993;</span> lscong666@gmail.com</div>
+    <div class="contact-item"><span class="icon">&#9873;</span> Floor 2nd, KIC2, #256 Songhu Road,<br>Yangpu Dist. Shanghai, China</div>
+    <div class="contact-item"><span class="icon">&#128279;</span> <a href="https://www.linkedin.com/in/shaocong-liang-89415257/">linkedin.com/in/shaocongliang</a></div>
+  </div>
+
+  <hr class="divider">
+
+  <div>
+    <div class="section-title">Skills</div>
+
+    <div class="skill-category">
+      <div class="skill-cat-name">Languages</div>
+      <div class="skill-tags">
+        <span class="skill-tag">C</span>
+        <span class="skill-tag">Python</span>
+        <span class="skill-tag">Jupyter</span>
+        <span class="skill-tag">Bash</span>
+      </div>
+    </div>
+
+    <div class="skill-category">
+      <div class="skill-cat-name">Performance Engineering</div>
+      <div class="skill-tags">
+        <span class="skill-tag">System Design</span>
+        <span class="skill-tag">Data Modeling</span>
+        <span class="skill-tag">Performance Optimization</span>
+        <span class="skill-tag">REST APIs</span>
+        <span class="skill-tag">Microservices</span>
+        <span class="skill-tag">Asynchronous Messaging</span>
+      </div>
+    </div>
+
+    <div class="skill-category">
+      <div class="skill-cat-name">Enterprise Storage</div>
+      <div class="skill-tags">
+        <span class="skill-tag">PowerStore</span>
+        <span class="skill-tag">Unity</span>
+        <span class="skill-tag">VNX/VNXe</span>
+        <span class="skill-tag">Data Mobility</span>
+        <span class="skill-tag">Replication</span>
+        <span class="skill-tag">Metro</span>
+      </div>
+    </div>
+
+    <div class="skill-category">
+      <div class="skill-cat-name">Cloud &amp; Infrastructure</div>
+      <div class="skill-tags">
+        <span class="skill-tag">OpenStack</span>
+        <span class="skill-tag">Distributed Architectures</span>
+        <span class="skill-tag">CI/CD</span>
+        <span class="skill-tag">Jenkins</span>
+      </div>
+    </div>
+  </div>
+
+  <hr class="divider">
+
+  <div>
+    <div class="section-title">Languages</div>
+    <div class="lang-row">
+      <span>Mandarin</span>
+      <div class="lang-bar-bg"><div class="lang-bar" style="width:100%"></div></div>
+    </div>
+    <div class="lang-row">
+      <span>Cantonese</span>
+      <div class="lang-bar-bg"><div class="lang-bar" style="width:100%"></div></div>
+    </div>
+    <div class="lang-row">
+      <span>English</span>
+      <div class="lang-bar-bg"><div class="lang-bar" style="width:80%"></div></div>
+    </div>
+  </div>
+
+  <hr class="divider">
+
+  <div>
+    <div class="section-title">Certifications</div>
+    <div class="cert-item"><a href="rsm.jpg">Registered Scrum Master (RSM)</a></div>
+    <div class="cert-item"><a href="rpo.JPG">Registered Product Owner (RPO)</a></div>
+    <div class="cert-item" style="margin-top:6px;"><a href="tmo.jpg">Toastmasters International<br>Advanced Communicator Bronze</a></div>
+  </div>
+</div>
+
+<!-- MAIN CONTENT -->
+<div class="main">
+
+  <div>
+    <div class="section-title">Professional Summary</div>
+    <div class="summary-text">
+      Results-driven Senior Performance Engineer with 14+ years building high-performance, large-scale enterprise storage systems, distributed architectures and open-source cloud infrastructure. Expert in system design, data modeling, and performance optimization, with hands-on experience designing REST APIs, microservices, and asynchronous messaging.
+    </div>
+  </div>
+
+  <div>
+    <div class="section-title">Experience</div>
+
+    <div class="exp-entry">
+      <div class="exp-top">
+        <span class="exp-role">Senior Performance Engineer | Data Mobility (DM)</span>
+        <span class="exp-date">January 2025 - Present</span>
+      </div>
+      <div class="exp-company">Dell Technologies (PowerStore), Shanghai, China</div>
+      <ul>
+        <li>Designed and implemented robust performance test cases for Data Mobility (DM) features — including sync/async replication and Metro — in close collaboration with technical specialists and the US-based performance automation team.</li>
+        <li>Developed a diagnostic Python tool to troubleshoot NAS Metro unplanned failover performance issues, delivering sub-second granularity into command execution frequency and system behavior.</li>
+        <li>Investigated the root cause of hourly latency spikes in synchronous replication through comparative analysis of performance flame graphs, driving cross-team alignment on architectural solutions.</li>
+        <li>Engineered a Proof-of-Concept (POC) to resolve inaccuracies in estimated completion times for large-volume initial syncs, improving operational visibility and user experience.</li>
+        <li>Drove resolution of complex NAS Metro unplanned failover performance issues alongside architects and area experts — resulting in design improvements across Event Infrastructure, fracture handling, and SDNAS.</li>
+        <li>Identified and resolved a MAPS 1,000-volume replication performance issue rooted in security configuration and SQL query inefficiencies.</li>
+        <li>Diagnosed and resolved critical production performance issues, including large-scale RPO alert failures, ICS high-latency events, and iBasic TCP connection and core/thread tuning problems.</li>
+        <li>Enhanced iBasic RBA tracing functionality by introducing 5 new tracing points, enabling more detailed and actionable diagnostic summaries.</li>
+        <li>Evaluated the performance impact of enabling Hyperthreading on DM workloads through structured performance testing.</li>
+      </ul>
+    </div>
+
+    <div class="exp-entry">
+      <div class="exp-top">
+        <span class="exp-role">Senior Performance Engineer | Data Mobility (DM)</span>
+        <span class="exp-date">January 2023 - Present</span>
+      </div>
+      <div class="exp-company">Dell Technologies (PowerStore), Shanghai, China</div>
+      <ul>
+        <li>Managed and executed large-scale performance benchmarking across multiple release cycles, including Bazelet, 25IRC2, and 26IRC1.</li>
+        <li>Validated high-density replication scenarios at enterprise scale: Async Replication (1,000 volumes with 15-min RPO and 200 volumes with 5-min RPO) and Sync Replication (256-volume configurations).</li>
+        <li>Directed comprehensive replication-over-Fibre-Channel (FC) performance analysis across Async, Sync, and Metro topologies.</li>
+        <li>Orchestrated MAPS performance testing with complex volume hierarchies — 2,000 total volumes and 125 Volume Groups (VGs) — under aggressive 15-minute RPO and 5-minute snapshot schedules.</li>
+        <li>Executed Metro sizer performance testing tuned with iBasic parameters (thread count, DP cores).</li>
+        <li>Conducted 2,000-volume async replication performance testing across various RPO targets, surfacing and resolving space-accounting latency spikes and CP queued-command bottlenecks.</li>
+        <li>Completed 1,000-volume migration performance testing, diagnosing high-latency issues under elevated IOPS conditions.</li>
+        <li>Performed replication-over-FC performance analysis using a network jammer to simulate adverse network conditions.</li>
+        <li>Completed performance evaluation of the dedicated ICS channel for retrying failed I/O on the peer node.</li>
+      </ul>
+    </div>
+
+    <div class="exp-entry">
+      <div class="exp-top">
+        <span class="exp-role">Senior Performance Engineer | Data Mobility (DM)</span>
+        <span class="exp-date">January 2022 - December 2022</span>
+      </div>
+      <div class="exp-company">Dell Technologies (PowerStore), Shanghai, China</div>
+      <ul>
+        <li>Developed multiple Python-based scripts and analysis tools for CP and DP performance analysis, large-scale automation, and operational diagnostics.</li>
+        <li>Created Jupyter Notebook graphical tool for visualizing CP command statistics and event analysis script reporting statistics across event categories.</li>
+        <li>Built CP queued-command analysis script for identifying control-path bottlenecks and large-scale automation framework supporting migration, replication, and Metro tests at 1,000–2,000 volume scale.</li>
+        <li>Optimized performance automation scripts to eliminate defects and improve testing reliability.</li>
+        <li>Implemented the fracture replication lifecycle operation as part of DMO development.</li>
+        <li>Designed and implemented memory management code in iBasic to eliminate heap allocation overhead.</li>
+        <li>Implemented metrics collection and calculation from control path to data path (Trif-288), including investigation into GUI display behavior.</li>
+        <li>Developed the Layer Service (LS) data collection framework, enabling collection of name attribute information across LS objects in large-scale configurations.</li>
+      </ul>
+    </div>
+
+    <div class="exp-entry">
+      <div class="exp-top">
+        <span class="exp-role">Senior Performance Engineer | Data Mobility (DM)</span>
+        <span class="exp-date">January 2020 - December 2022</span>
+      </div>
+      <div class="exp-company">Dell Technologies (PowerStore), Shanghai, China</div>
+      <ul>
+        <li>Improved code coverage tooling to calculate percentage with and without feature flags; refined and added unit test cases to raise overall coverage quality.</li>
+        <li>Led bug triage and resolution for DMO and general DM performance bottlenecks, securing on-time release delivery (including Goshawk).</li>
+        <li>Delivered complete support for VG-Metro feature delivery.</li>
+        <li>Maintained comprehensive documentation of performance tuning efforts — detailed test reports, optimization recommendations, and implementation results.</li>
+        <li>Established Jenkins CI/CD jobs for daily builds and sanity testing of Trif-288.</li>
+        <li>Completed a smooth Unity knowledge transfer and transitioned into branch management, including setting up a new shared branch for cross-team performance tuning and resolving rebase conflicts.</li>
+      </ul>
+    </div>
+
+    <div class="exp-entry">
+      <div class="exp-top">
+        <span class="exp-role">Senior Software Engineer | VDM & Storage Migration</span>
+        <span class="exp-date">January 2015 - January 2020</span>
+      </div>
+      <div class="exp-company">Dell EMC (Unity / PowerStore), Shanghai, China</div>
+      <ul>
+        <li>Spearheaded solutions to seamlessly migrate NAS servers across multiple EMC storage system releases, and architected disaster recovery capabilities through file system synchronous replication.</li>
+        <li>Engineered full-stack control path support for the VDM migration and file system sync replication features, covering the entire workflow from CLI to back-end subsystems.</li>
+        <li>Architected and implemented a robust state machine within the Mapped LUN (MLU) layer driver to orchestrate cross-component coordination for both features.</li>
+        <li>Designed idempotent failure recovery mechanisms, significantly improving system resilience and reducing failure recovery complexity.</li>
+        <li>Led database upgrade design across multiple product releases, ensuring seamless compatibility and forward migration paths.</li>
+        <li>Collaborated closely with US-based engineering teams on feature design, technical specification drafting, and cross-team alignment.</li>
+      </ul>
+    </div>
+
+    <div class="exp-entry">
+      <div class="exp-top">
+        <span class="exp-role">Senior Software Engineer</span>
+        <span class="exp-date">February 2013 - February 2015</span>
+      </div>
+      <div class="exp-company">Dell EMC, Shanghai, China</div>
+      <ul>
+        <li>Contributed to the open-source OpenStack community by developing the Cinder block storage driver plugin for EMC VNX/VNXe storage systems, enabling the cloud ecosystem to leverage enterprise-grade EMC storage.</li>
+        <li>Implemented toggle SP support, import/export volume, and consistent group features for the VNX OpenStack Cinder driver, enabling broader storage capabilities for the cloud community.</li>
+        <li>Triaged and resolved critical defects in the driver, maintaining high quality and stability for the open-source release.</li>
+      </ul>
+    </div>
+
+    <div class="exp-entry">
+      <div class="exp-top">
+        <span class="exp-role">Software Engineer</span>
+        <span class="exp-date">July 2011 - December 2013</span>
+      </div>
+      <div class="exp-company">EMC, Shanghai, China</div>
+      <ul>
+        <li>Delivered the file system recovery feature for the EMC VNXe Kittyhawk release.</li>
+        <li>Designed and built CLI interfaces on the MLU framework to expose and support file system recovery functionality.</li>
+        <li>Developed automated test suites using Perl and Python for comprehensive feature functional testing, improving overall software quality.</li>
+        <li>Maintained and enhanced the VNX upgrade feature to ensure smooth version transitions.</li>
+        <li>Built a cross-platform automated testing framework supporting Linux, Windows, AIX, and Solaris environments.</li>
+        <li>Collaborated with global engineering teams across the US, Russia, and India on product delivery.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div>
+    <div class="section-title">Education</div>
+    <div class="edu-entry">
+      <div class="edu-top">
+        <span class="edu-degree">Master's degree, Computer Science</span>
+        <span class="edu-date">2008 - 2011</span>
+      </div>
+      <div class="edu-school">Sichuan University, Chengdu, China</div>
+    </div>
+    <div class="edu-entry">
+      <div class="edu-top">
+        <span class="edu-degree">Bachelor's Degree, Computer Science</span>
+        <span class="edu-date">2004 - 2008</span>
+      </div>
+      <div class="edu-school">Sichuan University, Chengdu, China</div>
+    </div>
+  </div>
+
+</div>
+</div>
+
+<!-- CHINESE CONTENT -->
+<div id="content-zh" class="lang-content">
+<!-- SIDEBAR -->
+<div class="sidebar">
+  <div>
+    <h1>梁少聪</h1>
+    <div class="title">高级软件工程师<br>性能与存储系统</div>
+  </div>
+
+  <hr class="divider">
+
+  <div>
+    <div class="section-title">联系方式</div>
+    <div class="contact-item"><span class="icon">&#9993;</span> lscong666@gmail.com</div>
+    <div class="contact-item"><span class="icon">&#9873;</span> 中国上海市杨浦区松鹤路256号KIC2二楼</div>
+    <div class="contact-item"><span class="icon">&#128279;</span> <a href="https://www.linkedin.com/in/shaocong-liang-89415257/">linkedin.com/in/shaocongliang</a></div>
+  </div>
+
+  <hr class="divider">
+
+  <div>
+    <div class="section-title">技能</div>
+
+    <div class="skill-category">
+      <div class="skill-cat-name">编程语言</div>
+      <div class="skill-tags">
+        <span class="skill-tag">C</span>
+        <span class="skill-tag">Python</span>
+        <span class="skill-tag">Jupyter</span>
+        <span class="skill-tag">Bash</span>
+      </div>
+    </div>
+
+    <div class="skill-category">
+      <div class="skill-cat-name">性能工程</div>
+      <div class="skill-tags">
+        <span class="skill-tag">系统设计</span>
+        <span class="skill-tag">数据建模</span>
+        <span class="skill-tag">性能优化</span>
+        <span class="skill-tag">REST APIs</span>
+        <span class="skill-tag">微服务</span>
+        <span class="skill-tag">异步消息</span>
+      </div>
+    </div>
+
+    <div class="skill-category">
+      <div class="skill-cat-name">企业存储</div>
+      <div class="skill-tags">
+        <span class="skill-tag">PowerStore</span>
+        <span class="skill-tag">Unity</span>
+        <span class="skill-tag">VNX/VNXe</span>
+        <span class="skill-tag">数据迁移</span>
+        <span class="skill-tag">复制</span>
+        <span class="skill-tag">Metro</span>
+      </div>
+    </div>
+
+    <div class="skill-category">
+      <div class="skill-cat-name">云与基础设施</div>
+      <div class="skill-tags">
+        <span class="skill-tag">OpenStack</span>
+        <span class="skill-tag">分布式架构</span>
+        <span class="skill-tag">CI/CD</span>
+        <span class="skill-tag">Jenkins</span>
+      </div>
+    </div>
+  </div>
+
+  <hr class="divider">
+
+  <div>
+    <div class="section-title">语言</div>
+    <div class="lang-row">
+      <span>普通话</span>
+      <div class="lang-bar-bg"><div class="lang-bar" style="width:100%"></div></div>
+    </div>
+    <div class="lang-row">
+      <span>粤语</span>
+      <div class="lang-bar-bg"><div class="lang-bar" style="width:100%"></div></div>
+    </div>
+    <div class="lang-row">
+      <span>英语</span>
+      <div class="lang-bar-bg"><div class="lang-bar" style="width:80%"></div></div>
+    </div>
+  </div>
+
+  <hr class="divider">
+
+  <div>
+    <div class="section-title">认证</div>
+    <div class="cert-item"><a href="rsm.jpg">注册Scrum Master (RSM)</a></div>
+    <div class="cert-item"><a href="rpo.JPG">注册产品负责人 (RPO)</a></div>
+    <div class="cert-item" style="margin-top:6px;"><a href="tmo.jpg">Toastmasters国际演讲会<br>高级沟通者铜牌</a></div>
+  </div>
+</div>
+
+<!-- MAIN CONTENT -->
+<div class="main">
+
+  <div>
+    <div class="section-title">个人简介</div>
+    <div class="summary-text">
+      结果导向的高级性能工程师，拥有14年以上构建高性能、大规模企业存储系统、分布式架构和开源云基础设施的经验。精通系统设计、数据建模和性能优化，在REST API、微服务和异步消息传递设计方面具有丰富的实践经验。
+    </div>
+  </div>
+
+  <div>
+    <div class="section-title">工作经历</div>
+
+    <div class="exp-entry">
+      <div class="exp-top">
+        <span class="exp-role">高级性能工程师 | 数据迁移 (DM)</span>
+        <span class="exp-date">2025年1月 - 至今</span>
+      </div>
+      <div class="exp-company">戴尔科技 (PowerStore), 上海, 中国</div>
+      <ul>
+        <li>与技术专家和美国性能自动化团队紧密合作，为数据迁移（DM）功能（包括同步/异步复制和Metro）设计和实施稳健的性能测试用例。</li>
+        <li>开发了诊断Python工具，用于排查NAS Metro意外故障转移性能问题，提供命令执行频率和系统行为的亚秒级粒度分析。</li>
+        <li>通过性能火焰图的比较分析，调查同步复制中每小时延迟激增的根本原因，推动跨团队在架构解决方案上达成一致。</li>
+        <li>工程化概念验证（POC）以解决大容量初始同步预估完成时间不准确的问题，提高了运营可见性和用户体验。</li>
+        <li>与架构师和领域专家一起推动解决复杂的NAS Metro意外故障转移性能问题，从而在事件基础设施、断裂处理和SDNAS方面实现了设计改进。</li>
+        <li>识别并解决了基于安全配置和SQL查询效率低下的MAPS 1,000卷复制性能问题。</li>
+        <li>诊断并解决了关键生产性能问题，包括大规模RPO警报失败、ICS高延迟事件以及iBasic TCP连接和核心/线程调优问题。</li>
+        <li>通过引入5个新的跟踪点，增强了iBasic RBA跟踪功能，能够提供更详细和可操作的诊断摘要。</li>
+        <li>通过结构化性能测试评估了在DM工作负载上启用超线程的性能影响。</li>
+      </ul>
+    </div>
+
+    <div class="exp-entry">
+      <div class="exp-top">
+        <span class="exp-role">高级性能工程师 | 数据迁移 (DM)</span>
+        <span class="exp-date">2023年1月 - 至今</span>
+      </div>
+      <div class="exp-company">戴尔科技 (PowerStore), 上海, 中国</div>
+      <ul>
+        <li>在多个发布周期（包括Bazelet、25IRC2和26IRC1）管理和执行大规模性能基准测试。</li>
+        <li>在企业规模验证高密度复制场景：异步复制（1,000卷，15分钟RPO和200卷，5分钟RPO）和同步复制（256卷配置）。</li>
+        <li>指导跨异步、同步和Metro拓扑结构的复制-over-光纤通道（FC）性能综合分析。</li>
+        <li>在激进的15分钟RPO和5分钟快照计划下，编排具有复杂卷层次结构的MAPS性能测试——总共2,000个卷和125个卷组（VG）。</li>
+        <li>使用iBasic参数（线程数、DP核心）调优执行Metro sizer性能测试。</li>
+        <li>在各种RPO目标下执行2,000卷异步复制性能测试，发现并解决了空间计费延迟激增和CP排队命令瓶颈。</li>
+        <li>完成1,000卷迁移性能测试，在高IOPS条件下诊断高延迟问题。</li>
+        <li>使用网络干扰器模拟不良网络条件，执行复制-over-FC性能分析。</li>
+        <li>完成对在同行节点上重试失败I/O的专用ICS通道的性能评估。</li>
+      </ul>
+    </div>
+
+    <div class="exp-entry">
+      <div class="exp-top">
+        <span class="exp-role">高级性能工程师 | 数据迁移 (DM)</span>
+        <span class="exp-date">2022年1月 - 2022年12月</span>
+      </div>
+      <div class="exp-company">戴尔科技 (PowerStore), 上海, 中国</div>
+      <ul>
+        <li>开发了多个基于Python的脚本和分析工具，用于CP和DP性能分析、大规模自动化和运营诊断。</li>
+        <li>创建了Jupyter Notebook图形工具，用于可视化CP命令统计和事件分析脚本，报告跨事件类别的统计信息。</li>
+        <li>构建了CP排队命令分析脚本，用于识别控制路径瓶颈，以及支持1,000-2,000卷规模的迁移、复制和Metro测试的大规模自动化框架。</li>
+        <li>优化性能自动化脚本以消除缺陷并提高测试可靠性。</li>
+        <li>作为DMO开发的一部分，实施了断裂复制生命周期操作。</li>
+        <li>在iBasic中设计和实施了内存管理代码，以消除堆分配开销。</li>
+        <li>实施了从控制路径到数据路径的指标收集和计算（Trif-288），包括对GUI显示行为的调查。</li>
+        <li>开发了层服务（LS）数据收集框架，能够在大规模配置中收集LS对象的名称属性信息。</li>
+      </ul>
+    </div>
+
+    <div class="exp-entry">
+      <div class="exp-top">
+        <span class="exp-role">高级性能工程师 | 数据迁移 (DM)</span>
+        <span class="exp-date">2020年1月 - 2022年12月</span>
+      </div>
+      <div class="exp-company">戴尔科技 (PowerStore), 上海, 中国</div>
+      <ul>
+        <li>改进代码覆盖率工具，计算有和没有功能标志的百分比；完善并添加单元测试用例以提高整体覆盖率质量。</li>
+        <li>领导DMO和一般DM性能瓶颈的缺陷分类和解决，确保按时发布交付（包括Goshawk）。</li>
+        <li>完成VG-Metro功能交付的全面支持。</li>
+        <li>维护性能调优工作的综合文档——详细的测试报告、优化建议和实施结果。</li>
+        <li>为Trif-288建立了Jenkins CI/CD作业，用于日常构建和健全性测试。</li>
+        <li>完成Unity知识顺利转移，并过渡到分支管理，包括为跨团队性能调优建立新的共享分支和解决rebase冲突。</li>
+      </ul>
+    </div>
+
+    <div class="exp-entry">
+      <div class="exp-top">
+        <span class="exp-role">高级软件工程师 | VDM与存储迁移</span>
+        <span class="exp-date">2015年1月 - 2020年1月</span>
+      </div>
+      <div class="exp-company">戴尔EMC (Unity / PowerStore), 上海, 中国</div>
+      <ul>
+        <li>主导解决方案，在多个EMC存储系统版本间无缝迁移NAS服务器，并通过文件系统同步复制架构灾难恢复能力。</li>
+        <li>为VDM迁移和文件系统同步复制功能工程化全栈控制路径支持，涵盖从CLI到后端子系统的整个工作流程。</li>
+        <li>在映射LUN（MLU）层驱动程序中架构并实施了稳健的状态机，以协调跨组件的这两个功能。</li>
+        <li>设计了幂等故障恢复机制，显著提高了系统弹性并降低了故障恢复复杂性。</li>
+        <li>领导多个产品版本的数据库升级设计，确保无缝兼容性和前向迁移路径。</li>
+        <li>与美国工程团队密切合作，进行功能设计、技术规范起草和跨团队协调。</li>
+      </ul>
+    </div>
+
+    <div class="exp-entry">
+      <div class="exp-top">
+        <span class="exp-role">高级软件工程师</span>
+        <span class="exp-date">2013年2月 - 2015年2月</span>
+      </div>
+      <div class="exp-company">戴尔EMC, 上海, 中国</div>
+      <ul>
+        <li>通过为EMC VNX/VNXe存储系统开发Cinder块存储驱动程序插件，为开源OpenStack社区做出贡献，使云生态系统能够利用企业级EMC存储。</li>
+        <li>为VNX OpenStack Cinder驱动程序实施了切换SP支持、导入/导出卷和一致组功能，为云社区启用更广泛的存储能力。</li>
+        <li>分类并解决了驱动程序中的关键缺陷，为开源发布保持高质量和稳定性。</li>
+      </ul>
+    </div>
+
+    <div class="exp-entry">
+      <div class="exp-top">
+        <span class="exp-role">软件工程师</span>
+        <span class="exp-date">2011年7月 - 2013年12月</span>
+      </div>
+      <div class="exp-company">EMC, 上海, 中国</div>
+      <ul>
+        <li>为EMC VNXe Kittyhawk版本交付文件系统恢复功能。</li>
+        <li>在MLU框架上设计和构建CLI接口，以暴露和支持文件系统恢复功能。</li>
+        <li>使用Perl和Python开发自动化测试套件，进行全面功能功能测试，提高整体软件质量。</li>
+        <li>维护和增强VNX升级功能以确保平滑版本过渡。</li>
+        <li>构建支持Linux、Windows、AIX和Solaris环境的跨平台自动化测试框架。</li>
+        <li>与美国、俄罗斯和印度的全球工程团队合作进行产品交付。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div>
+    <div class="section-title">教育背景</div>
+    <div class="edu-entry">
+      <div class="edu-top">
+        <span class="edu-degree">计算机科学硕士学位</span>
+        <span class="edu-date">2008 - 2011</span>
+      </div>
+      <div class="edu-school">四川大学, 成都, 中国</div>
+    </div>
+    <div class="edu-entry">
+      <div class="edu-top">
+        <span class="edu-degree">计算机科学学士学位</span>
+        <span class="edu-date">2004 - 2008</span>
+      </div>
+      <div class="edu-school">四川大学, 成都, 中国</div>
+    </div>
+  </div>
+
+</div>
+</div>
+
+<!-- JAPANESE CONTENT -->
+<div id="content-ja" class="lang-content">
+<!-- SIDEBAR -->
+<div class="sidebar">
+  <div>
+    <h1>梁少聪</h1>
+    <div class="title">シニアソフトウェアエンジニア<br>パフォーマンス＆ストレージシステム</div>
+  </div>
+
+  <hr class="divider">
+
+  <div>
+    <div class="section-title">連絡先</div>
+    <div class="contact-item"><span class="icon">&#9993;</span> lscong666@gmail.com</div>
+    <div class="contact-item"><span class="icon">&#9873;</span> 中国上海市楊浦区松鶴路256号KIC2 2階</div>
+    <div class="contact-item"><span class="icon">&#128279;</span> <a href="https://www.linkedin.com/in/shaocong-liang-89415257/">linkedin.com/in/shaocongliang</a></div>
+  </div>
+
+  <hr class="divider">
+
+  <div>
+    <div class="section-title">スキル</div>
+
+    <div class="skill-category">
+      <div class="skill-cat-name">プログラミング言語</div>
+      <div class="skill-tags">
+        <span class="skill-tag">C</span>
+        <span class="skill-tag">Python</span>
+        <span class="skill-tag">Jupyter</span>
+        <span class="skill-tag">Bash</span>
+      </div>
+    </div>
+
+    <div class="skill-category">
+      <div class="skill-cat-name">パフォーマンスエンジニアリング</div>
+      <div class="skill-tags">
+        <span class="skill-tag">システム設計</span>
+        <span class="skill-tag">データモデリング</span>
+        <span class="skill-tag">パフォーマンス最適化</span>
+        <span class="skill-tag">REST APIs</span>
+        <span class="skill-tag">マイクロサービス</span>
+        <span class="skill-tag">非同期メッセージング</span>
+      </div>
+    </div>
+
+    <div class="skill-category">
+      <div class="skill-cat-name">エンタープライズストレージ</div>
+      <div class="skill-tags">
+        <span class="skill-tag">PowerStore</span>
+        <span class="skill-tag">Unity</span>
+        <span class="skill-tag">VNX/VNXe</span>
+        <span class="skill-tag">データモビリティ</span>
+        <span class="skill-tag">レプリケーション</span>
+        <span class="skill-tag">Metro</span>
+      </div>
+    </div>
+
+    <div class="skill-category">
+      <div class="skill-cat-name">クラウド＆インフラストラクチャ</div>
+      <div class="skill-tags">
+        <span class="skill-tag">OpenStack</span>
+        <span class="skill-tag">分散アーキテクチャ</span>
+        <span class="skill-tag">CI/CD</span>
+        <span class="skill-tag">Jenkins</span>
+      </div>
+    </div>
+  </div>
+
+  <hr class="divider">
+
+  <div>
+    <div class="section-title">言語</div>
+    <div class="lang-row">
+      <span>北京語</span>
+      <div class="lang-bar-bg"><div class="lang-bar" style="width:100%"></div></div>
+    </div>
+    <div class="lang-row">
+      <span>広東語</span>
+      <div class="lang-bar-bg"><div class="lang-bar" style="width:100%"></div></div>
+    </div>
+    <div class="lang-row">
+      <span>英語</span>
+      <div class="lang-bar-bg"><div class="lang-bar" style="width:80%"></div></div>
+    </div>
+  </div>
+
+  <hr class="divider">
+
+  <div>
+    <div class="section-title">認定資格</div>
+    <div class="cert-item"><a href="rsm.jpg">登録スクラムマスター (RSM)</a></div>
+    <div class="cert-item"><a href="rpo.JPG">登録プロダクトオーナー (RPO)</a></div>
+    <div class="cert-item" style="margin-top:6px;"><a href="tmo.jpg">Toastmasters International<br>アドバンストコミュニケーターブロンズ</a></div>
+  </div>
+</div>
+
+<!-- MAIN CONTENT -->
+<div class="main">
+
+  <div>
+    <div class="section-title">プロフィール</div>
+    <div class="summary-text">
+      結果指向のシニアパフォーマンスエンジニアとして、高性能・大規模エンタープライズストレージシステム、分散アーキテクチャ、オープンソースクラウドインフラの構築に14年以上の経験を持つ。システム設計、データモデリング、パフォーマンス最適化の専門家であり、REST API、マイクロサービス、非同期メッセージングの設計において実践的な経験を持つ。
+    </div>
+  </div>
+
+  <div>
+    <div class="section-title">職歴</div>
+
+    <div class="exp-entry">
+      <div class="exp-top">
+        <span class="exp-role">シニアパフォーマンスエンジニア | データモビリティ (DM)</span>
+        <span class="exp-date">2025年1月 - 現在</span>
+      </div>
+      <div class="exp-company">デルテクノロジーズ (PowerStore), 上海, 中国</div>
+      <ul>
+        <li>技術専門家および米国のパフォーマンス自動化チームと緊密に協力し、データモビリティ（DM）機能（同期/非同期レプリケーションおよびMetroを含む）の堅牢なパフォーマンステストケースを設計・実装。</li>
+        <li>NAS Metro予期せきフェイルオーバーのパフォーマンス問題をトラブルシューティングするための診断Pythonツールを開発し、コマンド実行頻度とシステム動作のサブ秒粒度の分析を提供。</li>
+        <li>パフォーマンスフレームグラフの比較分析を通じて、同期レプリケーションにおける毎時のレイテンシスパイクの根本原因を調査し、アーキテクチャソリューションに関するチーム間の調整を推進。</li>
+        <li>大容量初期同期の推定完了時間の不正確さを解決するための概念実証（POC）をエンジニアリングし、運用の可視性とユーザーエクスペリエンスを向上。</li>
+        <li>アーキテクトおよび領域専門家と共に複雑なNAS Metro予期せきフェイルオーバーのパフォーマンス問題の解決を主導し、イベントインフラストラクチャ、フラクチャ処理、SDNASの設計改善を実現。</li>
+        <li>セキュリティ設定とSQLクエリの非効率性に起因するMAPS 1,000ボリュームレプリケーションパフォーマンス問題を特定・解決。</li>
+        <li>大規模RPOアラート失敗、ICS高レイテンシイベント、iBasic TCP接続およびコア/スレッドチューニング問題を含む、重要な本番パフォーマンス問題を診断・解決。</li>
+        <li>5つの新しいトレースポイントを導入することでiBasic RBAトレース機能を強化し、より詳細で実用的な診断サマリーを提供。</li>
+        <li>構造化されたパフォーマンステストを通じて、DMワークロードでのハイパースレッディング有効化のパフォーマンス影響を評価。</li>
+      </ul>
+    </div>
+
+    <div class="exp-entry">
+      <div class="exp-top">
+        <span class="exp-role">シニアパフォーマンスエンジニア | データモビリティ (DM)</span>
+        <span class="exp-date">2023年1月 - 現在</span>
+      </div>
+      <div class="exp-company">デルテクノロジーズ (PowerStore), 上海, 中国</div>
+      <ul>
+        <li>複数のリリースサイクル（Bazelet、25IRC2、26IRC1を含む）にわたり大規模パフォーマンスベンチマークを管理・実行。</li>
+        <li>エンタープライズ規模で高密度レプリケーションシナリオを検証：非同期レプリケーション（1,000ボリューム、15分RPOおよび200ボリューム、5分RPO）および同期レプリケーション（256ボリューム構成）。</li>
+        <li>非同期、同期、Metroトポロジーにわたるレプリケーション-over-ファイバーチャネル（FC）パフォーマンスの包括的な分析を主導。</li>
+        <li>積極的な15分RPOおよび5分スナップショットスケジュールの下で、複雑なボリューム階層を持つMAPSパフォーマンステストを調整——合計2,000ボリュームおよび125ボリュームグループ（VG）。</li>
+        <li>iBasicパラメータ（スレッド数、DPコア）でチューニングしてMetro sizerパフォーマンステストを実行。</li>
+        <li>様々なRPOターゲットで2,000ボリューム非同期レプリケーションパフォーマンステストを実行し、空間アカウンティングレイテンシスパイクとCPキューコマンドボトルネックを発見・解決。</li>
+        <li>1,000ボリューム移行パフォーマンステストを完了し、高IOPS条件下で高レイテンシ問題を診断。</li>
+        <li>ネットワークジャマーを使用して不良ネットワーク条件をシミュレートし、レプリケーション-over-FCパフォーマンス分析を実行。</li>
+        <li>ピアノードで失敗したI/Oを再試行する専用ICSチャネルのパフォーマンス評価を完了。</li>
+      </ul>
+    </div>
+
+    <div class="exp-entry">
+      <div class="exp-top">
+        <span class="exp-role">シニアパフォーマンスエンジニア | データモビリティ (DM)</span>
+        <span class="exp-date">2022年1月 - 2022年12月</span>
+      </div>
+      <div class="exp-company">デルテクノロジーズ (PowerStore), 上海, 中国</div>
+      <ul>
+        <li>CPおよびDPパフォーマンス分析、大規模自動化、運用診断のために複数のPythonベーススクリプトおよび分析ツールを開発。</li>
+        <li>CPコマンド統計を可視化するためのJupyter Notebookグラフィカルツールを作成し、イベントカテゴリ全体の統計を報告するイベント分析スクリプトを作成。</li>
+        <li>制御パスボトルネックを識別するためのCPキューコマンド分析スクリプトを構築し、1,000-2,000ボリューム規模での移行、レプリケーション、Metroテストをサポートする大規模自動化フレームワークを構築。</li>
+        <li>欠陥を排除しテストの信頼性を向上させるためにパフォーマンス自動化スクリプトを最適化。</li>
+        <li>DMO開発の一部としてフラクチャレプリケーションライフサイクル操作を実装。</li>
+        <li>ヒープ割り当てオーバーヘッドを排除するためにiBasicでメモリ管理コードを設計・実装。</li>
+        <li>制御パスからデータパスへのメトリクス収集と計算（Trif-288）を実装し、GUI表示動作の調査を含む。</li>
+        <li>大規模構成でLSオブジェクトの名前属性情報を収集できるレイヤーサービス（LS）データ収集フレームワークを開発。</li>
+      </ul>
+    </div>
+
+    <div class="exp-entry">
+      <div class="exp-top">
+        <span class="exp-role">シニアパフォーマンスエンジニア | データモビリティ (DM)</span>
+        <span class="exp-date">2020年1月 - 2022年12月</span>
+      </div>
+      <div class="exp-company">デルテクノロジーズ (PowerStore), 上海, 中国</div>
+      <ul>
+        <li>機能フラグの有無によるパーセンテージを計算するコードカバレッジツールを改善。単体テストケースを改良・追加し、全体のカバレッジ品質を向上。</li>
+        <li>DMOおよび一般DMパフォーマンスボトルネックのバグトリアージと解決を主導し、（Goshawkを含む）タイムリーなリリース配信を確保。</li>
+        <li>VG-Metro機能配信の完全なサポートを提供。</li>
+        <li>パフォーマンスチューニング取り組みの包括的なドキュメントを維持——詳細なテストレポート、最適化推奨事項、実装結果。</li>
+        <li>Trif-288のデイリービルドおよび健全性テストのためにJenkins CI/CDジョブを確立。</li>
+        <li>Unityナレッジの円滑な移行を完了し、ブランチ管理に移行。クロスチームパフォーマンスチューニング用の新しい共有ブランチの設定とrebase競合の解決を含む。</li>
+      </ul>
+    </div>
+
+    <div class="exp-entry">
+      <div class="exp-top">
+        <span class="exp-role">シニアソフトウェアエンジニア | VDMとストレージ移行</span>
+        <span class="exp-date">2015年1月 - 2020年1月</span>
+      </div>
+      <div class="exp-company">デルEMC (Unity / PowerStore), 上海, 中国</div>
+      <ul>
+        <li>複数のEMCストレージシステムリリースにわたるNASサーバーのシームレスな移行を主導し、ファイルシステム同期レプリケーションを通じて災害復旧能力をアーキテクト。</li>
+        <li>VDM移行およびファイルシステム同期レプリケーション機能のフルスタック制御パスサポートをエンジニアリングし、CLIからバックエンドサブシステムまでの全ワークフローをカバー。</li>
+        <li>マップLUN（MLU）レイヤードライバ内で堅牢なステートマシンをアーキテクト・実装し、両方の機能のクロスコンポーネント調整を調整。</li>
+        <li>べき等な障害回復メカニズムを設計し、システムの回復力を大幅に向上し、障害回復の複雑さを低減。</li>
+        <li>複数の製品リリースにわたるデータベースアップグレード設計を主導し、シームレスな互換性と前方移行パスを確保。</li>
+        <li>機能設計、技術仕様ドラフト作成、チーム間調整のために米国のエンジニアリングチームと緊密に協力。</li>
+      </ul>
+    </div>
+
+    <div class="exp-entry">
+      <div class="exp-top">
+        <span class="exp-role">シニアソフトウェアエンジニア</span>
+        <span class="exp-date">2013年2月 - 2015年2月</span>
+      </div>
+      <div class="exp-company">デルEMC, 上海, 中国</div>
+      <ul>
+        <li>EMC VNX/VNXeストレージシステム用のCinderブロックストレージドライバープラグインを開発することにより、オープンソースOpenStackコミュニティに貢献し、クラウドエコシステムがエンタープライズグレードのEMCストレージを活用できるようにした。</li>
+        <li>VNX OpenStack CinderドライバーのトグルSPサポート、インポート/エクスポートボリューム、一貫性のあるグループ機能を実装し、クラウドコミュニティにより広範なストレージ機能を有効化。</li>
+        <li>ドライバーの重要な欠陥をトリアージ・解決し、オープンソースリリースの高品質と安定性を維持。</li>
+      </ul>
+    </div>
+
+    <div class="exp-entry">
+      <div class="exp-top">
+        <span class="exp-role">ソフトウェアエンジニア</span>
+        <span class="exp-date">2011年7月 - 2013年12月</span>
+      </div>
+      <div class="exp-company">EMC, 上海, 中国</div>
+      <ul>
+        <li>EMC VNXe Kittyhawkリリースのファイルシステム回復機能を提供。</li>
+        <li>MLUフレームワーク上でCLIインターフェースを設計・構築し、ファイルシステム回復機能を公開・サポート。</li>
+        <li>PerlとPythonを使用して自動化テストスイートを開発し、包括的な機能機能テストを行い、全体的なソフトウェア品質を向上。</li>
+        <li>スムーズなバージョン移行を確保するためにVNXアップグレード機能を維持・強化。</li>
+        <li>Linux、Windows、AIX、Solaris環境をサポートするクロスプラットフォーム自動化テストフレームワークを構築。</li>
+        <li>米国、ロシア、インドのグローバルエンジニアリングチームと製品配信に協力。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div>
+    <div class="section-title">学歴</div>
+    <div class="edu-entry">
+      <div class="edu-top">
+        <span class="edu-degree">コンピュータ科学修士号</span>
+        <span class="edu-date">2008 - 2011</span>
+      </div>
+      <div class="edu-school">四川大学, 成都, 中国</div>
+    </div>
+    <div class="edu-entry">
+      <div class="edu-top">
+        <span class="edu-degree">コンピュータ科学学士号</span>
+        <span class="edu-date">2004 - 2008</span>
+      </div>
+      <div class="edu-school">四川大学, 成都, 中国</div>
+    </div>
+  </div>
+
+</div>
+</div>
+
+</body>
+</html>
